@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import EcaLogo from '../components/EcaLogo';
-import { login, logout } from '../services/authService';
-import { INSTITUTE } from '../utils/constants';
+import EcaLogo from '../../components/EcaLogo';
+import { login, logout } from '../../services/authService';
+import { INSTITUTE } from '../../utils/constants';
 
 export default function Login() {
   const navigate = useNavigate();
