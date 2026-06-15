@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-eca-navy: #0f2d5e;
+  --color-eca-navy-dark: #071a38;
+  --color-eca-navy-light: #1a4a8a;
+  --color-eca-silver: #c8d4e8;
+  --color-eca-accent: #2563eb;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+input, select, textarea {
+  @apply w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm outline-none transition;
+}
+
+input:focus, select:focus, textarea:focus {
+  @apply border-eca-navy ring-2 ring-eca-navy/10;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-primary {
+  @apply bg-eca-navy text-white hover:bg-eca-navy-dark;
+}
+
+.btn-secondary {
+  @apply border border-slate-200 bg-white text-slate-700 hover:bg-slate-50;
+}
+
+.btn-danger {
+  @apply bg-red-600 text-white hover:bg-red-700;
+}
+
+.btn-success {
+  @apply bg-green-600 text-white hover:bg-green-700;
+}
+
+.card {
+  @apply rounded-xl border border-slate-200 bg-white p-5 shadow-sm;
+}
+
+.badge {
+  @apply inline-flex rounded-md px-2 py-0.5 text-xs font-medium;
+}
+
+.badge-green { @apply bg-green-100 text-green-800; }
+.badge-red { @apply bg-red-100 text-red-800; }
+.badge-blue { @apply bg-blue-100 text-blue-800; }
+.badge-yellow { @apply bg-yellow-100 text-yellow-800; }
+.badge-purple { @apply bg-purple-100 text-purple-800; }
+
+.table-wrap {
+  @apply overflow-x-auto rounded-xl border border-slate-200;
+}
+
+table.data-table {
+  @apply w-full text-sm;
+}
+
+table.data-table th {
+  @apply bg-slate-50 px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500;
+}
+
+table.data-table td {
+  @apply border-t border-slate-100 px-4 py-3;
+}
+
+table.data-table tr:hover td {
+  @apply bg-slate-50/80;
+}
